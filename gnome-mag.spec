@@ -13,6 +13,11 @@ Group:		Accessibility
 Url:		https://developer.gnome.org/projects/gap/
 Source0:	ftp://ftp.gnome.org/pub/GNOME/sources/gnome-ma/%{url_ver}/%{name}-%{version}.tar.bz2
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires: intltool
 BuildRequires: pkgconfig(dbus-glib-1)
 BuildRequires: pkgconfig(gconf-2.0)
