@@ -7,7 +7,7 @@
 Summary:	GNOME magnifier
 Name:		gnome-mag
 Version:	0.16.3
-Release:	8
+Release:	9
 License:	LGPLv2+
 Group:		Accessibility
 Url:		https://developer.gnome.org/projects/gap/
